@@ -1,6 +1,6 @@
 Welcome to the FlutterSession wiki!
 ***
-* Table of Contents
+* [Table of Contents](https://github.com/schixor88/FlutterSession/wiki/Table-of-Contents)
 ***
 ## What you need before starting
 - Flutter SDK setup
