@@ -1,4 +1,7 @@
-## Pre-workout topics
+## Preparation topics
+- `git fetch origin firebase` get the firebase branch
+- `git checkout firebase` checkout there
+- `flutter pub get` get libs
 - Firebase
 - CLI
 - NodeJS / NPM
